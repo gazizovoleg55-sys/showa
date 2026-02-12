@@ -1,0 +1,2 @@
+# showa
+show
